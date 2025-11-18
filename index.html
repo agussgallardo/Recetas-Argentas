@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recetas Argentas</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra superior con logo y buscador -->
+  <nav class="logo">
+    <ul class="nav-container">
+      <li>
+        <a href="index.html">
+          <img src="Img/Argentas__1_-removebg-preview.png" alt="Logo">
+        </a>
+      </li>
+
+      <li>
+        <div class="container">
+          <input class="hh" type="text" placeholder="¿Qué querés cocinar hoy?" onkeyup="filtrarTabla()">
+          <button>
+            <img class="img1_lupa" src="Img/busqueda-de-lupa.png" alt="lupa">
+          </button>
+        </div>
+      </li>
+
+      <li class="acciones">
+        <a href="Registrate.html" class="btn-amarillo">REGÍSTRATE</a>
+        <a href="Inicia_sesion.html" class="btn-texto">INICIAR SESIÓN</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Menú de navegación -->
+  <nav>
+    <div class="dropdown">
+      <a href="" class="dropbtn">Recetas Saladas</a>
+      <div class="dropdown-content">
+        <a href="Recetas_saladas/Carnes/Carnes.html">Carnes</a>
+        <a href="Recetas_saladas/Guarniciones/Guarniciones.html">Guarniciones</a>
+        <a href="Recetas_saladas/Pescados/Pascados.html">Pescados</a>
+        <a href="Recetas_saladas/salsas/Salsas.html">Salsas</a>
+        <a href="Recetas_saladas/Pastas/Pastas.html">Pastas</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="" class="dropbtn">Recetas Dulces</a>
+      <div class="dropdown-content">
+        <a href="Recetas_dulces/Tortas/Tortas.html">Tortas</a>
+        <a href="Recetas_dulces/postres/Postres.html">Postres</a>
+        <a href="Recetas_dulces/Budines/Budines.html">Budines</a>
+        <a href="Recetas_dulces/Tartas/Tartas.html">Tartas</a>
+        <a href="Recetas_dulces/Alfajores/Alfajores.html">Alfajores</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="" class="dropbtn">Dieta</a>
+      <div class="dropdown-content">
+        <a href="Dieta/Sin_gluten/sin_gluten.html">Sin gluten</a>
+        <a href="Dieta/deslatosada/Deslactosadas.html">Deslactosado</a>
+        <a href="Dieta/Vegatariano/Vegetariano.html">Vegetariana</a>
+        <a href="Dieta/Vegano/Vegano.html">Vegano</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="Conocenos.html" class="dropbtn">Conócenos</a>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <section class="receta-destacada">
+      <div class="imagen">
+        <a href="Rec_index/empanadassalteñas.html"><img src="Img/empanadas_saltenas_de_carne_77626_orig.jpg" alt="Empanadas salteñas"></a>
+      </div>
+
+      <div class="contenido">
+        <h4 class="subtitulo">RECETA DEL DÍA</h4>
+        <h1>Empanadas Salteñas</h1>
+        <p>
+          Hoy te invitamos a disfrutar de un clásico del norte argentino: las empanadas salteñas.
+          Crujientes por fuera y jugosas por dentro,
+          rellenas con carne cortada a cuchillo, papas,
+          huevo y el inconfundible sabor de sus especias.
+          Un pedacito de tradición en cada bocado.
+        </p>
+        <p class="autor">Por: Recetas Argentas</p>
+        <div class="extra">
+        <span>⏱️ 200 min</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor">
+      <section class="categoria">
+        <h2>Populares</h2>
+        <div class="grid">
+          <div class="card">
+            <a href="Rec_index/empanadas_cuchillo.html"><img src="Img/empanada_a_cuchilo.jpg" alt="Empanadas de carne"></a>
+            <div class="info">
+              <h3>Empanadas de carne cortada a cuchillo</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+          <div class="card">
+            <a href="Rec_index/locro_trdic.html"><img src="Img/locro criollo.jpg" alt="Locro criollo"></a>
+            <div class="info">
+              <h3>Tradicional Locro criollo</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+          <div class="card">
+           <a href="Rec_index/puchero.html"><img src="Img/puchero_receta.jpg" alt="Puchero"></a>
+            <div class="info">
+              <h3>Puchero</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+          <div class="card">
+            <a href="Rec_index/milaconpure.html"><img src="Img/pure-de-papa-con-pollo-broaster-large-qlJiPE4lyS.jpeg" alt="Milanesas con pure"></a>
+            <div class="info">
+              <h3>Milanesas con puré</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categoria">
+        <h2>Veganas</h2>
+        <div class="grid">
+          <div class="card">
+            <a href="Rec_index/mila_berenjena.html"><img src="Img/milanesas-de-berenjena.jpg" alt="Milanesa de berenjena"></a>
+            <div class="info">
+              <h3>Milanesa de berenjena</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+          <div class="card">
+            <a href="Rec_index/chori_vegano.html"><img src="Img/Choripan_vegano.jpg" alt="Choripan vegano"></a>
+            <div class="info">
+              <h3>Choripan</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+          <div class="card">
+            <a href="Rec_index/empanadas_veganas.html"><img src="Img/Empanadilla_vegana.jpg" alt="Empanadas"></a>
+            <div class="info">
+              <h3>Empanadas argentas</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+          <div class="card">
+            <a href="Rec_index/pan_vegano.html"><img src="Img/pan-vegano.jpg" alt="pan de zapallo"></a>
+            <div class="info">
+              <h3>Pan de zapallo</h3>
+              <p class="autor">Por: Recetas Argentas</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-text">
+        <h2>Página creada por Agustina Gallardo</h2>
+        <p>Todos los derechos reservados</p>
+        <p>Contacto: recetas_arg_@gmail.com</p>
+      </div>
+      <div class="footer-map">
+        <img src="Img/Sol_de_Mayo_Bandera_Argentina.png" alt="Sol de Argentina">
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>
+

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilo_registro.css">
+  <title>Document</title>
+</head>
+<body>
+  
+ <div class="form-box">
+      <h2>REGISTRATE</h2>
+      <form id="loginform">
+        <input type="text" id="usuario" placeholder="👤 Usuario" required>
+        <input type="email" id="email" placeholder="✉️ Email" required>
+        <input type="password" id="contrasena" placeholder="🔒 Contraseña" required>
+        <input type="password" id="confirmar" placeholder="🔒 Confirmar contraseña" required>
+ <button 
+ type="button"
+ class="button" onclick="if (confirm('¡USUARIO REGISTRADO!')) { window.location.href = 'index.html'; }">
+  INICIAR SESIÓN
+</button>
+        <div class="link">¿quieres volver a la pagina principal? <a href="index.html">Inicio</a></div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
